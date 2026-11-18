@@ -38,7 +38,7 @@ export default function HomePage() {
           note="Restored history and modern luxury"
           items={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/vertical-shot-beautiful-sauna-room-design-with-wall-tiles-wooden-bench_181624-27669.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/vertical-shot-beautiful-sauna-room-design-with-wall-tiles-wooden-bench_181624-27669.jpg?_wi=1",
               imageAlt: "wooden sauna room interior"
             },
             {
@@ -61,7 +61,7 @@ export default function HomePage() {
             {
               title: "Gourmet dining",
               description: "Seasonal tasting menus and fine wines served until late midnight.",
-              imageSrc: "https://img.b2bpic.net/free-photo/high-angle-dining-table-with-cutlery_23-2150312255.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/high-angle-dining-table-with-cutlery_23-2150312255.jpg?_wi=1",
               imageAlt: "elegant dining table setting"
             },
             {
@@ -79,7 +79,7 @@ export default function HomePage() {
             {
               title: "Private sauna",
               description: "Cedar stone saunas designed for deep restorative relaxation.",
-              imageSrc: "https://img.b2bpic.net/free-photo/vertical-shot-beautiful-sauna-room-design-with-wall-tiles-wooden-bench_181624-27669.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/vertical-shot-beautiful-sauna-room-design-with-wall-tiles-wooden-bench_181624-27669.jpg?_wi=2",
               imageAlt: "wooden sauna room interior"
             }
           ]}
@@ -142,7 +142,7 @@ export default function HomePage() {
                   value: "Private studio"
                 }
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/high-angle-dining-table-with-cutlery_23-2150312255.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/high-angle-dining-table-with-cutlery_23-2150312255.jpg?_wi=2",
               imageAlt: "elegant dining table setting",
               cta: {
                 text: "Explore spa",
